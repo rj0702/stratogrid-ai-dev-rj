@@ -128,59 +128,123 @@ export default function HeroImageWithHotspots() {
   }, []);
 
   const desktopHotspots = [
-    { id: 1, top: "62%", left: "66%", title: "Cluster Insights", label:"Label",
-      rows: [["Alert Score", "High"], ["Anomalies", "4"]],
+    { id: 1, top: "62%", left: "66%", title: "Risk Cluster", label:"Compliance",
+      rows: [["Severity", "Medium"], ["Signals", "16"]],
       width: "60px", height: "60px",
     },
-    { id: 2, top: "45%", left: "18%", title: "Sentiment Drift", label:"Label",
-      rows: [["Metric", "Low"], ["Trend", "Negative"]],
+    { id: 2, top: "45%", left: "18%", title: "McKinsey 7S Framework", label:"Strategy Misalignment",
+      rows: [["Metric", "Low"], ["Trend", "Neutral"]],
       width: "60px", height: "60px",
     },
-    { id: 3, top: "58%", left: "50%", title: "Leadership Gap", label:"Label",
-      rows: [["Urgency", "Medium"], ["Impact", "6/10"]],
+    { id: 3, top: "58%", left: "50%", title: "Collaboration Gap", label:"Knowledge Silos",
+      rows: [["Time to Find Information", "High"], ["Low Content", "42%"]],
       width: "60px", height: "60px",
     },
-    { id: 4, top: "32%", left: "38%", title: "Risk Cluster", label:"Label",
-      rows: [["Severity", "Critical"], ["Tickets", "23"]],
+    { id: 4, top: "32%", left: "38%", title: "Risk Cluster", label:"Compliance",
+      rows: [["Severity", "Critical"], ["Signals", "23"]],
       width: "60px", height: "60px",
     },
-    { id: 5, top: "32%", left: "58%", title: "Risk Factor", label:"Label",
-      rows: [["Severity", "Critical"], ["Tickets", "23"]],
+    { id: 5, top: "32%", left: "58%", title: "Product", label:"Customer Expericence",
+      rows: [["FCR", "65%"], ["ER", "23%"]],
       width: "60px", height: "60px",
     },
-    { id: 6, top: "38%", left: "74%", title: "Cluster Factor", label:"Label",
-      rows: [["Severity", "Critical"], ["Tickets", "23"]],
+    { id: 6, top: "38%", left: "74%", title: "Vulnerabilities", label:"Security",
+      rows: [["Vulnerable Assets", "32%"], ["False Positive %", "18%"]],
       width: "60px", height: "60px",
     },
   ];
 
   // ↓↓↓ Adjust these for mobile as per your visual testing ↓↓↓
+  // const mobileHotspots = [
+  //   { id: 1, top: "62%", left: "66%", title: "Cluster Insights", label:"Label",
+  //     rows: [["Alert Score", "High"], ["Anomalies", "4"]],
+  //     width: "50px", height: "50px",
+  //   },
+  //   { id: 2, top: "45%", left: "18%", title: "Sentiment Drift", label:"Label",
+  //     rows: [["Metric", "Low"], ["Trend", "Positive"]],
+  //     width: "50px", height: "50px",
+  //   },
+  //   { id: 3, top: "56%", left: "48%", title: "Leadership Gap", label:"Label",
+  //     rows: [["Urgency", "Medium"], ["Impact", "6/10"]],
+  //     width: "50px", height: "50px",
+  //   },
+  //   { id: 4, top: "28%", left: "32%", title: "Risk Cluster", label:"Label",
+  //     rows: [["Severity", "Critical"], ["Tickets", "23"]],
+  //     width: "50px", height: "50px",
+  //   },
+  //   { id: 5, top: "32%", left: "58%", title: "Risk Factor", label:"Label",
+  //     rows: [["Severity", "Critical"], ["Tickets", "23"]],
+  //     width: "50px", height: "50px",
+  //   },
+  //   // { id: 6, top: "36%", left: "76%", title: "Cluster Factor", label:"Label",
+  //   //   rows: [["Severity", "Critical"], ["Tickets", "23"]],
+  //   //   width: "50px", height: "50px",
+  //   // },
+  // ];
+
   const mobileHotspots = [
-    { id: 1, top: "62%", left: "66%", title: "Cluster Insights", label:"Label",
-      rows: [["Alert Score", "High"], ["Anomalies", "4"]],
-      width: "50px", height: "50px",
-    },
-    { id: 2, top: "45%", left: "18%", title: "Sentiment Drift", label:"Label",
-      rows: [["Metric", "Low"], ["Trend", "Negative"]],
-      width: "50px", height: "50px",
-    },
-    { id: 3, top: "56%", left: "48%", title: "Leadership Gap", label:"Label",
-      rows: [["Urgency", "Medium"], ["Impact", "6/10"]],
-      width: "50px", height: "50px",
-    },
-    { id: 4, top: "28%", left: "32%", title: "Risk Cluster", label:"Label",
-      rows: [["Severity", "Critical"], ["Tickets", "23"]],
-      width: "50px", height: "50px",
-    },
-    { id: 5, top: "32%", left: "58%", title: "Risk Factor", label:"Label",
-      rows: [["Severity", "Critical"], ["Tickets", "23"]],
-      width: "50px", height: "50px",
-    },
-    // { id: 6, top: "36%", left: "76%", title: "Cluster Factor", label:"Label",
-    //   rows: [["Severity", "Critical"], ["Tickets", "23"]],
-    //   width: "50px", height: "50px",
-    // },
-  ];
+  {
+    id: 1,
+    top: "62%",
+    left: "66%",
+    title: "Risk Cluster",
+    label: "Compliance",
+    rows: [["Severity", "Medium"], ["Signals", "16"]],
+    width: "50px",
+    height: "50px",
+  },
+  {
+    id: 2,
+    top: "45%",
+    left: "18%",
+    title: "McKinsey 7S Framework",
+    label: "Strategy Misalignment",
+    rows: [["Metric", "Low"], ["Trend", "Neutral"]],
+    width: "50px",
+    height: "50px",
+  },
+  {
+    id: 3,
+    top: "56%",
+    left: "48%",
+    title: "Collaboration Gap",
+    label: "Knowledge Silos",
+    rows: [["Time to Find Information", "High"], ["Low Content", "42%"]],
+    width: "50px",
+    height: "50px",
+  },
+  {
+    id: 4,
+    top: "28%",
+    left: "32%",
+    title: "Risk Cluster",
+    label: "Compliance",
+    rows: [["Severity", "Critical"], ["Signals", "23"]],
+    width: "50px",
+    height: "50px",
+  },
+  {
+    id: 5,
+    top: "32%",
+    left: "58%",
+    title: "Product",
+    label: "Customer Expericence",
+    rows: [["FCR", "65%"], ["ER", "23%"]],
+    width: "50px",
+    height: "50px",
+  },
+  // optional 6th hotspot for mobile if you want it included:
+  // {
+  //   id: 6,
+  //   top: "...", 
+  //   left: "...",
+  //   title: "Vulnerabilities",
+  //   label: "Security",
+  //   rows: [["Vulnerable Assets", "32%"], ["False Positive %", "18%"]],
+  //   width: "50px",
+  //   height: "50px",
+  // },
+];
 
   const hotspots = isMobile ? mobileHotspots : desktopHotspots;
 
@@ -223,7 +287,7 @@ export default function HeroImageWithHotspots() {
   {/* <div className="border-2 border-dashed border-neutral-100 rounded-full w-full h-full"></div> */}
 
   {/* label immediately below the circle */}
-  <span className="flex flex-row justify-center items-center gap-1 mt-4 font-bold uppercase text-sm text-neutral-200">
+  <span className="flex flex-row justify-center items-center gap-1 mt-4 font-medium text-sm text-neutral-200">
     <span className="relative flex size-3 mb-1">
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-500 opacity-75"></span>
         <span className="relative inline-flex size-3 rounded-full bg-red-500"></span>
@@ -240,7 +304,7 @@ export default function HeroImageWithHotspots() {
         left: cursorPos.x + 10,
       }}
     >
-      <h4 className="font-semibold text-white mb-2">{spot.title}</h4>
+      <h4 className="text-sm font-semibold text-white mb-2">{spot.title}</h4>
       <hr className="mt-1 mb-3 text-neutral-700"/>
 
       {spot.rows.map((row, index) => (

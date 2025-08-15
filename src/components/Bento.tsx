@@ -15,10 +15,7 @@ export default function Bento() {
                               </Highlighter>
         </h2>
         <p className="text-neutral-400 max-w-2xl mx-auto">
-          Got questions? We got answers. Check out our frequently asked
-          questions section to find valuable insights into our processes,
-          pricing, and more. Transparency is at the core of our client
-          interactions.
+          Our unique approach combines advanced AI with a deep understanding of enterprise needs. Here’s how we deliver value:
         </p>
       </div>
 

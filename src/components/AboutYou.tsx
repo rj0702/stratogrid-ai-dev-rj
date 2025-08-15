@@ -26,7 +26,7 @@ export default function LeaderVideoSection(){
                     </Highlighter> Himself</h2>
 
       {/* Subtitle */}
-      <p className="text-neutral-400 max-w-2xl text-center mb-10">Our CEO, Mr. Balaji Sivakumar shares the idea and working along with the mission, vision, and the exciting journey ahead.</p>
+      {/* <p className="text-neutral-400 max-w-2xl text-center mb-10">Our CEO, Mr. Balaji Sivakumar shares the idea and working along with the mission, vision, and the exciting journey ahead.</p> */}
 
       {/* Video Container */}
       <div className="w-full max-w-4xl aspect-video rounded-2xl overflow-hidden shadow-lg">

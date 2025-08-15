@@ -17,12 +17,12 @@ export default function TrustBuilders() {
             Guess!
           </Highlighter>
         </h2>
-        <p className="text-neutral-400 max-w-2xl mx-auto">
+        {/* <p className="text-neutral-400 max-w-2xl mx-auto">
           Got questions? We&apos;ve got answers. Check out our frequently asked
           questions section to find valuable insights into our processes,
           pricing, and more. Transparency is at the core of our client
           interactions.
-        </p>
+        </p> */}
       </div>
 
       {/* 3 items animated with delay */}
@@ -49,7 +49,7 @@ export default function TrustBuilders() {
             viewport={{ once: true }}
             className="flex flex-col items-center"
           >
-            <Image src={item.img} alt="icon" className="w-24 h-24 mb-4" />
+            <Image src={item.img} alt="icon" width={256} height={256} quality={100} className="w-24 h-24 mb-4" />
             <p className="text-neutral-400 text-sm font-medium">{item.text}</p>
           </motion.div>
         ))}

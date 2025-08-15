@@ -9,7 +9,7 @@ function Footer() {
             <p>
               © {new Date().getFullYear()} All rights reserved - Stratogrid
             </p>
-            <p>
+            {/* <p>
               Designed & Developed by{' '}
               <a
                 href="https://aimankulay.vercel.app/"
@@ -19,7 +19,7 @@ function Footer() {
               >
                 Aiman Kulay
               </a>
-            </p>
+            </p> */}
         </div>
     </div>
   )
