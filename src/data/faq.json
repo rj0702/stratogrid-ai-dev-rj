@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the Stratogrid.ai platform?",
+    "answer": "Stratogrid.ai is an enterprise-grade AI/ML platform that transforms complex, unstructured, and disconnected data into real-time, actionable intelligence for strategic decision-making.",
+    "isFeatured": true
+  },
+  {
+    "question": "What are the core capabilities of Stratogrid.ai?",
+    "answer": "NLP for Insights Extraction – Processes communications, documents, and meeting notes; extracts key themes, trends, and strategic drivers.\n\nPattern Recognition for Strategy Execution – Tracks success/failure drivers across divisions; enables dynamic, data-driven adjustments.\n\nReal-Time Sentiment Analysis – Detects mood and engagement trends; flags morale risks early.\n\nAnomaly Detection & Risk Identification – Spots deviations from expected performance; provides early warnings for misalignment, compliance gaps, and operational risks.",
+    "isFeatured": true
+  },
+  {
+    "question": "Does Stratogrid.ai offer specialized modules?",
+    "answer": "Yes.\n\nCompliance Automation – AI-driven PII detection and removal; SEC, FINRA, GDPR compliance at capture; end-to-end encryption and audit trails.\n\nAdvanced Data Clustering & Visualization – BERT embeddings + UMAP for dimensionality reduction, PyTorch SOM clustering, Voronoi/hex tessellation for interactive mapping.\n\nOperational Intelligence Dashboard – Continuous KPI, sentiment, and drift monitoring; zoom-based semantic maps with cluster labels and density overlays.",
+    "isFeatured": true
+  },
+  {
+    "question": "What gives Stratogrid.ai its technical edge?",
+    "answer": "Secure, cloud-native architecture for high-volume, low-latency processing.\n\nMultilingual AI for global enterprise coverage.\n\nNoise reduction below 2% in high-dimensional clustering.\n\nAgentic AI Readiness Scoring to recommend automation and AI agent deployment strategies.",
+    "isFeatured": true
+  },
+  {
+    "question": "What business impact can organizations expect?",
+    "answer": "30% fewer compliance penalties.\n\n40% higher operational efficiency.\n\n25% faster decision-making cycles.\n\nProven results across finance, manufacturing, and high-tech industries.",
+    "isFeatured": true
+  },
+  {
+    "question": "What problem does Stratogrid.ai solve?",
+    "answer": "Large enterprises lose billions annually to decision latency — the gap between when a signal occurs and when someone acts.\n\nMost organizations lack:\n- Real-time visibility into strategy execution.\n- Early warning for emerging risks.\n- Unified insights from fragmented data sources.\n- Proactive compliance at data capture.",
+    "isFeatured": true
+  },
+  {
+    "question": "What does Stratogrid.ai actually do?",
+    "answer": "Stratogrid.ai is an enterprise-grade AI decision intelligence platform that:\n- Monitors execution in real time.\n- Ingests and interprets both structured and unstructured data.\n- Flags strategic drift, duplicated issues across silos, and compliance gaps.\n- Scores readiness for AI automation deployment — all with privacy-by-design.",
+    "isFeatured": true
+  },
+  {
+    "question": "How does the platform work, step-by-step?",
+    "answer": "Data Ingestion – Connects to ERP, CRM, ticketing, and communication tools.\n\nNeural Hygiene – Removes PII in real time, enforcing SEC, FINRA, and GDPR compliance.\n\nSemantic Understanding – Embeds text with multilingual BERT models to preserve meaning.\n\nStructure Preservation & Clustering – UMAP reduces data to 10D; PyTorch SOM organizes it into a 2D neuron lattice; trained on millions of points using GPU acceleration.\n\nInteractive Mapping – Voronoi and hex tessellations generate an interactive semantic map.\n\nAI Labeling & Scoring – GPT-based multi-zoom region labeling + Agentic AI Readiness Scoring.\n\nDashboards & Alerts – Real-time maps, KPIs, and alerts for anomalies and silos.",
+    "isFeatured": true
+  },
+  {
+    "question": "Can you share a real-world modeled example?",
+    "answer": "Yes. In a simulated manufacturing environment, Stratogrid detected a credential gap duplicated across three silos. The platform recommended unified remediation. Resolution time dropped from 6 weeks to 10 days. This prevented a multimillion-dollar delay.",
+    "isFeatured": true
+  },
+  {
+    "question": "What is Stratogrid.ai’s technical edge?",
+    "answer": "Processes 120K+ signals/second with sub-200ms latency.\n\nDelivers 21% cleaner clustering vs. UMAP+HDBSCAN.\n\nCloud-agnostic deployment (GCP, AWS, Azure).\n\nBuilt on open-source for vendor lock-in avoidance.\n\nUnique Theme Duplication Detection and Organizational Alignment Mapping capabilities.",
+    "isFeatured": true
+  },
+  {
+    "question": "What is the closing takeaway for leaders?",
+    "answer": "Stratogrid.ai acts as the living neural map of your enterprise — Seeing patterns as they form. Identifying silos before they harden. Keeping leadership connected to reality in real time. It’s a proven, scalable architecture designed to transform how enterprises run, decide, and adapt.",
+    "isFeatured": true
+  }
+]
