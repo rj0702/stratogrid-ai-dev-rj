@@ -1,0 +1,22 @@
+[
+  { "term": "lovelove", "votes": 15, "color": "#e74c3c" },
+  { "term": "vida", "votes": 10, "color": "#3498db" },
+  { "term": "felicidad", "votes": 8, "color": "#2ecc71" },
+  { "term": "amistad", "votes": 7, "color": "#9b59b6" },
+  { "term": "familia", "votes": 10, "color": "#f1c40f" },
+  { "term": "trabajo", "votes": 9, "color": "#e67e22" },
+  { "term": "viaje", "votes": 5, "color": "#1abc9c" },
+  { "term": "hogar", "votes": 3, "color": "#34495e" },
+  { "term": "salud", "votes": 10, "color": "#c0392b" },
+  { "term": "conocimiento", "votes": 8, "color": "#7f8c8d" },
+  { "term": "paz", "votes": 2, "color": "#D2691E" },
+  { "term": "libertad", "votes": 4, "color": "#008B8B" },
+  { "term": "creatividad", "votes": 3, "color": "#6A5ACD" },
+  { "term": "exploración", "votes": 2, "color": "#8B4513" },
+  { "term": "sueños", "votes": 2, "color": "#BDB76B" },
+  { "term": "espiritualidad", "votes": 3, "color": "#FF8C00" },
+  { "term": "arte", "votes": 3, "color": "#ADFF2F" },
+  { "term": "cultura", "votes": 4, "color": "#FF4500" },
+  { "term": "música", "votes": 4, "color": "#00BFFF" },
+  { "term": "naturaleza", "votes": 4, "color": "#8B008B" }
+]

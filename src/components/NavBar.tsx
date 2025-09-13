@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import { IconMenu2, IconX } from '@tabler/icons-react';
 import BookDemoButton from '@/components/BookDemoButton';
+import Link from 'next/link';
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -14,12 +15,12 @@ function Navbar() {
   const closeMenu = () => setIsMenuOpen(false);
 
   return (
-    <div className="font-sans z-50 top-0 sticky bg-black" suppressHydrationWarning>
+    <div className="font-sans z-90 top-0 sticky bg-black" suppressHydrationWarning>
       <nav className="flex px-4 justify-between gap-4 items-center md:justify-between md:px-4 py-4  bg-black max-w-7xl mx-auto w-full">
         
 
                 {/* Logo */}
-        <Image src="/logo.png" alt="logo" width={170} height={130} />
+        <Link href='/'><Image src="/logo.png" alt="logo" width={170} height={130} /></Link>
 
 
         {/* Desktop Navigation */}
@@ -36,7 +37,10 @@ function Navbar() {
             Book a Demo
           </button>
         </div> */}
-        <BookDemoButton />
+        <div className='flex flex-row items-center justify-center'>
+          <a href='/investor' className='hidden md:flex text-white text-sm font-semibold mr-4 hover:text-neutral-200 hover:underline transition duration-300'>Become an Investor</a>
+          <BookDemoButton />
+        </div>
 
         {/* Hamburger Menu Icon */}
         <div className="hidden">

@@ -19,6 +19,7 @@ interface HighlighterProps {
   children: React.ReactNode;
   action?: AnnotationAction;
   color?: string;
+  textcolor?: string;
   strokeWidth?: number;
   animationDuration?: number;
   iterations?: number;
@@ -30,10 +31,11 @@ export function Highlighter({
   children,
   action = "highlight",
   color = "#ffd1dc", // Default pink color
+  textcolor="#ffffff",
   strokeWidth = 1.5,
   animationDuration = 600,
-  iterations = 2,
-  padding = 2,
+  iterations = 1,
+  padding = 1,
   multiline = true,
 }: HighlighterProps) {
   const elementRef = useRef<HTMLSpanElement>(null);
@@ -63,6 +65,7 @@ export function Highlighter({
   }, [
     action,
     color,
+    textcolor,
     strokeWidth,
     animationDuration,
     iterations,
@@ -72,7 +75,13 @@ export function Highlighter({
 
   return (
     <span ref={elementRef} className="relative inline-block bg-transparent">
+    <span
+      ref={elementRef}
+      className="relative inline-block bg-transparent"
+      style={{ color: textcolor }}
+    >
       {children}
+    </span>
     </span>
   );
 }

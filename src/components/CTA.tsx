@@ -4,7 +4,7 @@ import BookDemoButton from './BookDemoButton';
 function CTA() {
   return (
     <div className="bg-black w-full p-8">
-      <div className="flex flex-col justify-center items-center border border-neutral-800 bg-neutral-900 max-w-6xl w-full rounded-xl mx-auto text-center py-10 md:py-12 gap-y-3 sm:gap-y-4 px-4 sm:px-8">
+      <div className="flex flex-col justify-center items-center rounded-2xl bg-neutral-950 border border-neutral-800 max-w-6xl w-full mx-auto text-center py-10 md:py-12 gap-y-3 sm:gap-y-4 px-4 sm:px-8">
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-white">
           Ready to get started?
         </h1>

@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import faqData from "@/data/faq.json";
-import { Highlighter } from "./ui/highlighter";
+// import { Highlighter } from "./ui/highlighter";
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -15,12 +15,13 @@ export default function FAQ() {
 
   return (
     <section className="bg-black text-white py-20 px-8">
-      <div className="max-w-3xl mx-auto text-center">
+      <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">
           Your Questions. {" "}
-                                        <Highlighter action="underline" iterations={4} color="#009966">
-                                          Answered.
-                                        </Highlighter>
+          {/* <Highlighter action="underline" iterations={4} color="#009966">
+            Answered.
+          </Highlighter> */}
+          <span className="text-emerald-400">Answered.</span>
         </h2>
         <p className="text-neutral-400 max-w-2xl mx-auto">
           Got questions? We&apos;ve got answers. Check out our frequently asked
@@ -38,7 +39,7 @@ export default function FAQ() {
           >
             <button
               onClick={() => toggleAccordion(index)}
-              className="w-full flex justify-between items-center text-left px-6 py-4 focus:outline-none bg-neutral-900 hover:bg-neutral-800 transition-colors"
+              className="w-full flex justify-between items-center text-left px-6 py-4 focus:outline-none bg-neutral-950 hover:bg-neutral-900/70 transition-colors"
             >
               <span className="font-medium">{faq.question}</span>
               <motion.span
