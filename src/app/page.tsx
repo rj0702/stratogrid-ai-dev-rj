@@ -26,8 +26,8 @@ export default function Home() {
       {/* <Hero4/> */}
       <Compliance/>
       <About/>
-      <ScrollIcons/>
-      <LeaderVideoSection/>
+      {/* <ScrollIcons/> */}
+      {/* <LeaderVideoSection/> */}
       <TrustBuilder/>
       {/* <IntegrationsSection/> */}
       <HowItWorks/>
