@@ -3,7 +3,7 @@ import React from "react";
 import BookDemoButton from "./BookDemoButton";
 import { motion } from "framer-motion";
 import { Highlighter } from "./ui/highlighter";
-import { TextAnimate } from "./ui/text-animate";
+// import { TextAnimate } from "./ui/text-animate";
 // import { MorphingText } from "@/components/ui/morphing-text";
 import { ShineBorder } from "@/components/ui/shine-border";
 import Image from "next/image";
@@ -40,15 +40,14 @@ function HeroGrid() {
             Neural Map.
           </Highlighter>{" "}
           </motion.h1>
-        <TextAnimate
-          animation="fadeIn"
-          by="line"
-          as="p"
-          delay={0.3}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-neutral-400 max-w-md my-6"
         >
-          The first-ever organizational brain scan — revealing every pattern, every department, every risk, every connection.
-        </TextAnimate>
+          The first-ever organizational brain scan — revealing every pattern, every department, every risk, every connection. Imagine Google Maps for your organization.
+        </motion.p>
 
         <BookDemoButton />
       </div>
