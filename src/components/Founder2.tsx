@@ -155,7 +155,8 @@ export default function Founder2() {
 
 
 <Link href="/" className="absolute flex flex-row gap-1 mt-12 text-neutral-500 hover:text-neutral-200 z-20 px-4 cursor-pointer"><ArrowLeft size={22} />Back</Link>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 z-10 mx-4">
+            <div className="flex flex-col-reverse sm:flex-col justify-center items-center z-10 relative">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 z-10 mx-4">
          {/* Left: full div image */}
           <div className="relative w-full h-[200px] sm:h-[500px]">
             </div>
@@ -167,10 +168,10 @@ export default function Founder2() {
             <span className="text-emerald-500">Balaji<br /></span>Sivakumar
           </h1>
           <p className="text-justify text-neutral-500 text-sm pt-4 max-w-xl leading-relaxed">
-            Cofounder of Stratogrid.ai, I live where algorithms meet armbars. Jiu Jitsu sharpened my instinct to find leverage under pressure, enterprise AI gave me the tools to turn complexity into clarity. I travel to expand perspective, I keep dogs close to stay grounded. At Stratogrid, that mix becomes our edge—discipline, adaptability, and relentless execution to outmaneuver chaos and deliver decisions leaders can trust.
+            Cofounder of Stratogrid.ai, I live where algorithms meet armbars. Jiu Jitsu sharpens my instinct to find leverage under pressure, enterprise AI gave me the tools to turn complexity into clarity. I travel to expand perspective, I keep dogs close to stay grounded. At Stratogrid, that mix becomes our edge—discipline, adaptability, and relentless execution to outmaneuver chaos and deliver decisions leaders can trust.
           </p>
           <Image
-            src="/laurel.png"
+            src="/laurel1.png"
             alt="laurel"
             width={280}
             height={84}
@@ -178,11 +179,12 @@ export default function Founder2() {
           />
         </div>
             </div>
+            <div className="flex justify-center items-center z-30">
+              <p className="animate-bounce flex flex-row font-semibold gap-1 mt-6 text-white bg-neutral-200/30 rounded-full z-20 px-8 py-2"><ArrowDown size={22} />Scroll down to read the article</p>
+            </div>
+            </div>
 
-
-        <div className="flex justify-center items-center z-30">
-          <p className="animate-bounce flex flex-row font-semibold gap-1 mt-6 text-white bg-neutral-200/30 rounded-full z-20 px-8 py-2"><ArrowDown size={22} />Scroll down to read the article</p>
-        </div>
+                    
 
 
             <section className="grid grid-cols-1 md:grid-cols-2 mx-auto gap-10 md:gap-16 lg:gap-24 px-6 py-12 sm:pb-20 sm:pt-32 max-w-7xl bg-black text-white">
