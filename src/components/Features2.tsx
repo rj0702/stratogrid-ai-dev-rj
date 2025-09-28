@@ -53,7 +53,7 @@ export default function Features2() {
         </div>
 
         {/* Proof row */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center my-20">
+        {/* <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center my-20">
           <div>
             <p className="text-5xl font-bold text-emerald-400">98%</p>
             <p className="text-neutral-400 text-sm">Client retention</p>
@@ -66,7 +66,7 @@ export default function Features2() {
             <p className="text-5xl font-bold text-emerald-400">100+</p>
             <p className="text-neutral-400 text-sm">Enterprise integrations</p>
           </div>
-        </div>
+        </div> */}
 
         {/* Cards */}
         <div className="flex flex-row justify-center items-center flex-wrap max-w-6xl gap-8">

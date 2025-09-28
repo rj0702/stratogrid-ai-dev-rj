@@ -149,12 +149,17 @@ export default function BookDemoModal() {
     agree: false,
   };
 
-  const businessEmailDomains = ["gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "aol.com"];
+  // const businessEmailDomains = ["gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "aol.com"];
 
+  // const validateEmail = (email: string) => {
+  //   const domain = email.split("@")[1]?.toLowerCase();
+  //   if (!domain) return false;
+  //   return !businessEmailDomains.includes(domain);
+  // };
+  // ✅ Simple email regex check (only format, no domain restriction)
   const validateEmail = (email: string) => {
-    const domain = email.split("@")[1]?.toLowerCase();
-    if (!domain) return false;
-    return !businessEmailDomains.includes(domain);
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email.toLowerCase());
   };
 
   const [formData, setFormData] = useState(initialFormData);
@@ -170,7 +175,7 @@ export default function BookDemoModal() {
     e.preventDefault();
 
     if (!validateEmail(formData.email)) {
-      setEmailError("Please use your business email address.");
+      setEmailError("Please enter a valid email address.");
       return;
     }
 
@@ -203,7 +208,7 @@ if (response.ok) {
         </button>
 
         {/* Title */}
-        <h2 className="text-2xl font-bold text-white mb-2">Book a Demo</h2>
+        <h2 className="text-2xl font-bold text-white mb-2">Contact our Founder</h2>
         <p className="text-neutral-600 mb-6">
           Schedule a demo to see how you can map all your on-prem servers, cloud instances, applications, and dependencies in under 60 minutes.
         </p>
@@ -223,7 +228,7 @@ if (response.ok) {
           <div>
             <input
               type="email"
-              placeholder="Business Email *"
+              placeholder="Email *"
               className="p-3 rounded-lg bg-neutral-800 w-full focus:outline-emerald-600"
               value={formData.email}
               required
@@ -268,7 +273,7 @@ if (response.ok) {
             // className="bg-gradient-to-r from-emerald-400 to-emerald-600 cursor-pointer text-white font-bold py-3 rounded-full shadow hover:opacity-90 transition"
             className="bg-gradient-to-r from-emerald-400 to-emerald-600 cursor-pointer text-white font-semibold py-2 rounded-full shadow hover:opacity-90 transition"
           >
-            Book a Demo
+            Submit
           </button>
         </form>
       </div>

@@ -26,9 +26,9 @@ import Image from "next/image";
 function HeroGrid() {
   return (
     <div className="flex flex-col items-center pb-16">
-      <div className="font-sans max-w-7xl mx-auto w-full min-h-full grid grid-cols-1 md:grid-cols-[35%_65%] bg-black text-white sm:py-12 px-8 sm:px-0">
+      <div className="font-sans max-w-7xl mx-auto w-full min-h-full grid grid-cols-1 md:grid-cols-[35%_65%] bg-black text-white sm:py-12 px-2 sm:px-0">
       {/* Left Text Column */}
-      <div className="relative flex flex-col justify-start items-start max-w-3xl mx-auto py-8 sm:py-20 sm:pl-12">
+      <div className="relative flex flex-col justify-start items-start max-w-3xl mx-auto px-6 py-8 sm:py-20 sm:pl-12">
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -77,7 +77,7 @@ function HeroGrid() {
             className="relative z-20 bg-transparent w-full h-auto rounded-xl aspect-square"
           > 
             <Image
-              src="/grid1.gif"
+              src="/grid1.webp"
               alt="Grid 1"
               className="z-20 w-full h-auto rounded-xl translate-y-12 shadow-lg aspect-square border-1 border-neutral-800"
               width={400}
@@ -97,7 +97,7 @@ function HeroGrid() {
             className="relative z-20 bg-transparent w-full h-auto rounded-xl aspect-square"
           >
             <Image
-              src="/grid2.gif"
+              src="/grid2.webp"
               alt="Grid 1"
               className="z-20 w-full h-auto rounded-xl -translate-y-12 shadow-lg aspect-square border-1 border-neutral-800"
               width={400}
@@ -135,7 +135,7 @@ function HeroGrid() {
             className="relative z-20 bg-transparent w-full h-auto rounded-xl aspect-square"
           >
             <Image
-              src="/grid3.gif"
+              src="/grid3.webp"
               alt="Grid 1"
               className="z-20 w-full h-auto rounded-xl translate-y-12 shadow-lg aspect-square border-1 border-neutral-800"
               width={400}
@@ -155,7 +155,7 @@ function HeroGrid() {
             className="relative z-20 bg-transparent w-full h-auto rounded-xl aspect-square"
           >
             <Image
-              src="/grid4.gif"
+              src="/grid4.webp"
               alt="Grid 1"
               className="z-20 w-full h-auto rounded-xl -translate-y-12 shadow-lg aspect-square border-1 border-neutral-800"
               width={400}

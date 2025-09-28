@@ -109,7 +109,7 @@ export default function TrustBuilders() {
         {trustItems.map((item, idx) => (
           <motion.div
             key={idx}
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 0 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut", delay: idx * 0.15 }}
             viewport={{ once: true }}

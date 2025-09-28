@@ -11,6 +11,8 @@
 } */
 
 @theme inline {
+  --font-sans: var(--font-geist-sans);
+  
   --animate-shine: shine var(--duration) infinite linear;
 
   --radius-sm: calc(var(--radius) - 4px);

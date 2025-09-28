@@ -37,11 +37,11 @@ function HowItWorks() {
               </div> */}
       <div className="w-full max-w-[1200px]">
         <Image
-          src="/Process.png"
+          src="/Process3.png"
           alt="Hero visualization"
           width={1920}       // original image width
           height={2662}      // original image height
-          className="w-full h-auto mb-8"
+          className="w-full h-auto mb-8 px-4"
           priority
         />
       </div>

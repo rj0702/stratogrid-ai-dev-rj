@@ -3,7 +3,7 @@ import CTA from "@/components/CTA"
 import FAQ from "@/components/FAQ"
 import About from "@/components/AboutUs"
 // import Bento from "@/components/Bento"
-import LeaderVideoSection from "@/components/AboutYou"
+// import LeaderVideoSection from "@/components/AboutYou"
 import HowItWorks from "@/components/HowItWorks";
 import TrustBuilder from "@/components/TrustBuilder";
 import Compliance from "@/components/Compliance";
@@ -15,7 +15,7 @@ import Features2 from "@/components/Features2"
 // import Hero4 from "@/components/Hero4";
 // import Hero5 from "@/components/Hero5";
 import HeroGrid from "@/components/HeroGrid";
-import { ScrollIcons } from "@/components/scroll-icons";
+// import { ScrollIcons } from "@/components/scroll-icons";
 
 export default function Home() {
   return (

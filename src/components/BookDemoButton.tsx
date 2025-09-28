@@ -10,7 +10,7 @@ export default function BookDemoButton({ children }: { children?: React.ReactNod
     //   className="bg-white text-black w-30 text-xs font-semibold py-2 px-4 hover:bg-neutral-200 rounded-md cursor-pointer"
       suppressHydrationWarning
     >
-      {children || "Book a Demo"}
+      {children || "Contact our Founder"}
     </button>
   );
 }
