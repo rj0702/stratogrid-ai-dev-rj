@@ -168,7 +168,7 @@ export default function Founder2() {
             <span className="text-emerald-500">Balaji<br /></span>Sivakumar
           </h1>
           <p className="text-justify text-neutral-500 text-sm pt-4 max-w-xl leading-relaxed">
-            Cofounder of Stratogrid.ai, I live where algorithms meet armbars. Jiu Jitsu sharpens my instinct to find leverage under pressure, enterprise AI gave me the tools to turn complexity into clarity. I travel to expand perspective, I keep dogs close to stay grounded. At Stratogrid, that mix becomes our edge—discipline, adaptability, and relentless execution to outmaneuver chaos and deliver decisions leaders can trust.
+            Founder of Stratogrid.ai, I live where algorithms meet armbars. Jiu Jitsu sharpens my instinct to find leverage under pressure, enterprise AI gave me the tools to turn complexity into clarity. I travel to expand perspective, I keep dogs close to stay grounded. At Stratogrid, that mix becomes our edge—discipline, adaptability, and relentless execution to outmaneuver chaos and deliver decisions leaders can trust.
           </p>
           <Image
             src="/laurel1.png"
