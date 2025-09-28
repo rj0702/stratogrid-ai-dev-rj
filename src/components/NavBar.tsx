@@ -100,9 +100,10 @@ function Navbar() {
         <div className="hidden md:flex flex-row items-center">
           <a
             href="/founder"
-            className="text-white text-sm font-semibold mr-6 hover:text-emerald-500 transition duration-300"
+            // className="text-white text-sm font-semibold mr-6 hover:text-emerald-500 transition duration-300"
+            className="bg-neutral-400 text-black text-xs font-semibold py-2 px-4 hover:bg-emerald-500 rounded-full cursor-pointer mr-2"
           >
-            Meet our Founder
+            About our Founder
           </a>
           <BookDemoButton />
         </div>
@@ -141,14 +142,20 @@ function Navbar() {
             : "opacity-0 -translate-y-4 pointer-events-none"
         }`}
       >
-        <div className="mx-4 bg-neutral-900/80 backdrop-blur-md border border-neutral-600 rounded-xl shadow-xl py-6 px-6">
-          <nav className="flex flex-col space-y-5">
+        <div className="mx-4 bg-neutral-900/80 backdrop-blur-md border border-neutral-600 shadow-xl py-8 rounded-full">
+          <nav className="flex flex-row gap-x-6 justify-center items-center">
             <a
               href="/founder"
               onClick={closeMenu}
-              className="text-white text-base font-semibold hover:text-emerald-400 transition"
+              
             >
-              Meet our Founder
+              <button
+              // className="flex flex-row cursor-pointer text-white text-md font-semibold pb-4 rounded-full cursor-pointer  hover:text-emerald-500 transition-all duration-300"
+              className="bg-neutral-400 text-black text-xs font-semibold py-2 px-4 hover:bg-emerald-500 rounded-full cursor-pointer"
+              suppressHydrationWarning
+            >
+              About our Founder
+            </button>
             </a>
 
             <div onClick={closeMenu}>
