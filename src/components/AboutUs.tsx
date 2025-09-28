@@ -154,7 +154,7 @@ export default function About() {
           {aboutSections.map((block, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 0 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease: "easeOut", delay: i * 0.15 }}
               viewport={{ once: true }}

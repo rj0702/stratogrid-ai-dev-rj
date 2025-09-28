@@ -112,7 +112,7 @@ interface Client {
 
 export default function Compliance() {
   const clients: Client[] = [
-    { id: 1, name: "SEC", image: "/compliance/sec.png" },
+    { id: 1, name: "SEC", image: "/compliance/sec1.png" },
     { id: 2, name: "FINRA", image: "/compliance/finra.png" },
     { id: 3, name: "GDPR", image: "/compliance/gdpr.png" },
     { id: 4, name: "SOX", image: "/compliance/sox.png" },
