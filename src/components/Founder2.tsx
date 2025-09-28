@@ -48,23 +48,24 @@
 import React, { useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { X } from "lucide-react";
+import { X, ArrowLeft, ArrowDown } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import Link from "next/link";
 
-interface FlipBookProps {
-  width: number;
-  height: number;
-  size?: "stretch" | "fixed";
-  showCover?: boolean;
-  usePortrait?: boolean;
-  flippingTime?: number;
-  drawShadow?: boolean;
-  maxShadowOpacity?: number;
-  autoSize?: boolean;
-  showPageCorners?: boolean;
-  mobileScrollSupport?: boolean;
-  children: React.ReactNode;
-}
+// interface FlipBookProps {
+//   width: number;
+//   height: number;
+//   size?: "stretch" | "fixed";
+//   showCover?: boolean;
+//   usePortrait?: boolean;
+//   flippingTime?: number;
+//   drawShadow?: boolean;
+//   maxShadowOpacity?: number;
+//   autoSize?: boolean;
+//   showPageCorners?: boolean;
+//   mobileScrollSupport?: boolean;
+//   children: React.ReactNode;
+// }
 
 const HTMLFlipBook = dynamic(() => import("react-pageflip"), { ssr: false });
 
@@ -153,7 +154,7 @@ export default function Founder2() {
            </div>
 
 
-
+<Link href="/" className="absolute flex flex-row gap-1 mt-12 text-neutral-500 hover:text-neutral-200 z-20 px-4 cursor-pointer"><ArrowLeft size={22} />Back</Link>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 z-10 mx-4">
          {/* Left: full div image */}
           <div className="relative w-full h-[200px] sm:h-[500px]">
@@ -179,7 +180,9 @@ export default function Founder2() {
             </div>
 
 
-        
+        <div className="flex justify-center items-center z-30">
+          <p className="animate-bounce flex flex-row font-semibold gap-1 mt-6 text-white bg-neutral-200/30 rounded-full z-20 px-8 py-2"><ArrowDown size={22} />Scroll down to read the article</p>
+        </div>
 
 
             <section className="grid grid-cols-1 md:grid-cols-2 mx-auto gap-10 md:gap-16 lg:gap-24 px-6 py-12 sm:pb-20 sm:pt-32 max-w-7xl bg-black text-white">
