@@ -1,15 +1,12 @@
-
-// "use client";
-
+// 'use client';
 // import React, { useEffect, useMemo, useState } from "react";
 // import dynamic from "next/dynamic";
 // import Image from "next/image";
-// import { X } from "lucide-react";
+// import { X, ArrowLeft, ArrowDown } from "lucide-react";
 // import { motion, AnimatePresence } from "framer-motion";
+// import Link from "next/link";
 
-// const HTMLFlipBook: any = dynamic(() => import("react-pageflip"), {
-//   ssr: false,
-// });
+// const HTMLFlipBook = dynamic(() => import("react-pageflip"), { ssr: false });
 
 // const PAGES = [
 //   "/book/cover.png",
@@ -20,7 +17,6 @@
 //   "/book/back.png",
 // ];
 
-// // Page aspect ratio
 // const NATURAL_W = 1000;
 // const NATURAL_H = 1400;
 // const PAGE_RATIO = NATURAL_W / NATURAL_H;
@@ -28,13 +24,7 @@
 // const Page = React.forwardRef<HTMLDivElement, { src: string; alt: string }>(
 //   ({ src, alt }, ref) => (
 //     <div ref={ref} className="w-full h-full relative">
-//       <Image
-//         src={src}
-//         alt={alt}
-//         fill
-//         className="object-contain"
-//         unoptimized
-//       />
+//       <Image src={src} alt={alt} fill className="object-contain" unoptimized />
 //     </div>
 //   )
 // );
@@ -48,11 +38,12 @@
 //   useEffect(() => {
 //     const handleResize = () => {
 //       const vh = window.innerHeight;
-//       const targetH = vh * 0.7; // scale to viewport height
+//       const scaleFactor = window.innerWidth < 768 ? 0.6 : 0.9;
+//       const targetH = vh * scaleFactor;
 //       const targetW = targetH * PAGE_RATIO;
 
 //       setDims({ w: Math.floor(targetW), h: Math.floor(targetH) });
-//       setIsPortrait(window.innerWidth < 768); // portrait for mobile
+//       setIsPortrait(window.innerWidth < 768);
 //     };
 
 //     handleResize();
@@ -78,90 +69,160 @@
 //   );
 
 //   return (
-//     <div className=" flex flex-col justify-center items-center w-full bg-black">
-//         <h2 className="text-3xl md:text-4xl font-bold mt-8 px-6 text-center">
-//           Get to know the <span className="text-emerald-400"> Founder</span>
-//         </h2>
-//     <section className="grid grid-cols-1 md:grid-cols-2 mx-auto gap-10 md:gap-16 lg:gap-24 px-6 py-12 sm:py-20 max-w-7xl bg-black text-white">
-//       {/* Left: Book thumbnail */}
-//       <div className="flex flex-col items-center justify-center text-center relative space-y-4">
-        
-//         <button
-//           onClick={() => setIsOpen(true)}
-//           className={`cursor-pointer transition-transform duration-300 hover:scale-105 ${
-//             isOpen ? "opacity-50" : "opacity-100"
-//           }`}
-//         >
-//           <Image
-//             src={PAGES[0]}
-//             // src="/book/magzine-mockup.png"
-//             alt="Book Cover"
-//             width={Math.round(NATURAL_W * 0.28)} // 🔹 reduced by ~10%
-//             height={Math.round(NATURAL_H * 0.28)}
-//             className="rounded-xl shadow-2xl object-contain"
-//             //  border border-neutral-800
-//             unoptimized
-//           />
-//         </button>
-//         <p className="text-sm text-neutral-400">
-//           Click the magazine to read it
-//         </p>
+//     <section className="font-sans relative text-white max-w-7xl mx-auto">
+//       {/* Background image */}
+//       <div className="absolute z-0 w-full md:w-[710px] lg:w-[950px]">
+//         <Image
+//           src="/bg-Copy2.png"
+//           alt="BG"
+//           width={950}
+//           height={1400}
+//           priority
+//           unoptimized
+//           className="object-cover object-top rounded-lg z-0"
+//         />
 //       </div>
 
-//       {/* Right: Info */}
-//       <div className="flex flex-col justify-start sm:my-12 text-start md:text-left space-y-3">
-//         <p className="text-neutral-500 text-sm leading-relaxed max-w-md">
-//           Founder & CEO
-//         </p>
-//         <h2 className="text-3xl md:text-4xl font-bold">
-//           Balaji <span className="text-emerald-400"> Sivakumar</span>
-//         </h2>
-//         <p className="text-neutral-200 font-medium text-lg max-w-lg">
-//           TradeFlock Magazine - Most Visonary Tech Leader 2025 
-//         </p>
-//         <p className="text-neutral-500 text-sm leading-relaxed max-w-md mx-auto md:mx-0">
-//           Some more information about the book, description, etc. Styled
-//           consistently with the FAQ section, using subtle gray tones and an
-//           emerald accent for highlights.
-//         </p>
+//       {/* Back link */}
+//       <Link
+//         href="/"
+//         className="absolute flex flex-row gap-1 mt-16 text-neutral-500 hover:text-neutral-200 z-20 px-4 cursor-pointer"
+//       >
+//         <ArrowLeft size={22} /> Back
+//       </Link>
+
+//       <div className="flex flex-col sm:flex-col justify-center items-center z-10 relative">
+//         {/* ✅ Sticky Scroll Indicator */}
+//         {/* ✅ Scroll Down Indicator (Sticky below Navbar) */}
+// <div className="sticky top-20 z-40 w-full flex justify-center items-center py-4 bg-gradient-to-b from-black/80 to-transparent">
+//   <p className="animate-bounce flex flex-row font-semibold gap-1 text-white bg-neutral-200/30 rounded-full px-8 py-2 backdrop-blur-sm">
+//     <ArrowDown size={22} /> Scroll down to read the article
+//   </p>
+// </div>
+
+//         {/* Intro Section */}
+//         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 z-10 mx-4">
+//           <div className="relative w-full h-[200px] sm:h-[500px]"></div>
+
+//           <div className="flex flex-col justify-start items-start py-6 z-10">
+//             <p className="text-neutral-500 font-medium text-xl">Meet</p>
+//             <h1 className="text-white text-5xl sm:text-8xl md:text-6xl lg:text-8xl font-bold tracking-tight">
+//               <span className="text-emerald-500">Balaji<br /></span>Sivakumar
+//             </h1>
+//             <p className="text-justify text-neutral-500 text-sm pt-4 max-w-xl leading-relaxed">
+//               Founder of Stratogrid.ai, I live where algorithms meet armbars.
+//               Jiu Jitsu sharpens my instinct to find leverage under pressure,
+//               enterprise AI gave me the tools to turn complexity into clarity. I
+//               travel to expand perspective, I keep dogs close to stay grounded.
+//               At Stratogrid, that mix becomes our edge—discipline, adaptability,
+//               and relentless execution to outmaneuver chaos and deliver
+//               decisions leaders can trust.
+//             </p>
+//             <Image
+//               src="/laurel1.png"
+//               alt="laurel"
+//               width={280}
+//               height={84}
+//               className="object-contain pt-8 mx-auto sm:mx-0"
+//             />
+//           </div>
+//         </div>
 //       </div>
 
-//       {/* Overlay Flipbook */}
-//       <AnimatePresence>
-//         {isOpen && (
-//           <motion.div
-//             key="overlay"
-//             initial={{ opacity: 0 }}
-//             animate={{ opacity: 1 }}
-//             exit={{ opacity: 0 }}
-//             className="fixed inset-0 z-50 flex items-center justify-center bg-black"
+//       {/* Article Section */}
+//       <section className="grid grid-cols-1 md:grid-cols-2 mx-auto gap-10 md:gap-16 lg:gap-24 px-6 py-12 sm:pb-20 sm:pt-32 max-w-7xl bg-black text-white">
+//         {/* Left: Book thumbnail */}
+//         <div className="flex flex-col items-center justify-center text-center relative space-y-4">
+//           <button
+//             onClick={() => setIsOpen(true)}
+//             className={`cursor-pointer transition-transform duration-300 hover:scale-105 ${
+//               isOpen ? "opacity-50" : "opacity-100"
+//             }`}
 //           >
-//             {/* Close button */}
-//             <button
-//               onClick={() => setIsOpen(false)}
-//               className="absolute top-20 right-6 md:top-20 md:right-10 text-white bg-neutral-800/80 hover:bg-neutral-700 p-2 rounded-full shadow-lg"
-//             >
-//               <X size={22} />
-//             </button>
+//             <Image
+//               src="/book/magzine-mockup.png"
+//               alt="Book Cover"
+//               width={Math.round(NATURAL_W * 0.28)}
+//               height={Math.round(NATURAL_H * 0.28)}
+//               className="rounded-xl shadow-2xl object-contain"
+//               unoptimized
+//             />
+//           </button>
+//           <p className="text-sm text-neutral-400">Click the magazine to read it</p>
+//         </div>
 
-//             {/* Flipbook (unchanged animation) */}
+//         {/* Right: Info */}
+//         <div className="flex flex-col justify-start sm:my-12 text-start md:text-left space-y-3 z-10">
+//           <h2 className="text-3xl md:text-5xl font-bold">
+//             <span className="text-emerald-400">TradeFlock</span> Magazine
+//           </h2>
+//           <p className="text-neutral-200 font-medium text-lg max-w-lg">
+//             Vol 09 | Issue 27 | September 2025
+//           </p>
+//           <p className="text-justify text-neutral-500 text-sm leading-relaxed max-w-md mx-auto md:mx-0">
+//             Stratogrid.ai is built like a neural map for the enterprise—an
+//             algorithmic fight plan against chaos. We fuse UMAP, SOM, and
+//             generative AI to expose blind spots, decode risks, and surface
+//             clarity in real time. Think of it as Jiu Jitsu for strategy:
+//             disciplined, adaptive, relentless. From compliance to execution,
+//             Stratogrid submits uncertainty and empowers leaders to act with
+//             precision, speed, and confidence.
+//           </p>
+//         </div>
+
+//         {/* Overlay Flipbook */}
+//         <AnimatePresence>
+//           {isOpen && (
 //             <motion.div
-//               initial={{ scale: 0.9, opacity: 0.9 }}
-//               animate={{ scale: 1, opacity: 1 }}
-//               exit={{ scale: 0.9, opacity: 0 }}
-//               transition={{ duration: 0.4, ease: [0.2, 0.9, 0.2, 1] }}
-//               className="shadow-2xl"
+//               key="overlay"
+//               initial={{ opacity: 0 }}
+//               animate={{ opacity: 1 }}
+//               exit={{ opacity: 0 }}
+//               className="fixed inset-0 z-90 flex items-center justify-center bg-black"
 //             >
-//               <HTMLFlipBook {...flipOptions}>
-//                 {PAGES.map((src, i) => (
-//                   <Page key={`page-${i}`} src={src} alt={`Page ${i}`} />
-//                 ))}
-//               </HTMLFlipBook>
+//               <button
+//                 onClick={() => setIsOpen(false)}
+//                 className="absolute top-6 right-6 md:top-10 md:right-10 text-white bg-neutral-800/80 hover:bg-neutral-700 p-2 rounded-full shadow-lg"
+//               >
+//                 <X size={22} />
+//               </button>
+
+//               <motion.div
+//                 initial={{ scale: 0.9, opacity: 0.9 }}
+//                 animate={{ scale: 1, opacity: 1 }}
+//                 exit={{ scale: 0.9, opacity: 0 }}
+//                 transition={{ duration: 0.4, ease: [0.2, 0.9, 0.2, 1] }}
+//                 className="shadow-2xl"
+//               >
+//                 <HTMLFlipBook
+//                   {...flipOptions}
+//                   className="flipbook"
+//                   style={{ width: flipOptions.width, height: flipOptions.height }}
+//                   startPage={0}
+//                   minWidth={300}
+//                   minHeight={400}
+//                   maxWidth={1200}
+//                   maxHeight={1600}
+//                   drawShadow={true}
+//                   flippingTime={600}
+//                   usePortrait={isPortrait}
+//                   showPageCorners={true}
+//                   mobileScrollSupport={true}
+//                   startZIndex={0}
+//                   clickEventForward={true}
+//                   useMouseEvents={true}
+//                   swipeDistance={30}
+//                   disableFlipByClick={false}
+//                 >
+//                   {PAGES.map((src, i) => (
+//                     <Page key={`page-${i}`} src={src} alt={`Page ${i}`} />
+//                   ))}
+//                 </HTMLFlipBook>
+//               </motion.div>
 //             </motion.div>
-//           </motion.div>
-//         )}
-//       </AnimatePresence>
+//           )}
+//         </AnimatePresence>
+//       </section>
 //     </section>
-//     </div>
 //   );
 // }

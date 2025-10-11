@@ -85,24 +85,24 @@ export default function LeaderVideoSection() {
           transition={{ duration: 0.3, ease: "easeOut" }}
           className="w-full max-w-4xl aspect-video rounded-2xl overflow-hidden border border-neutral-800 hover:border-emerald-500/40 shadow-xl"
         >
-          {/* <iframe
-            src="https://www.youtube.com/embed/sJGVcb5fn2c?si=eQsnwgRFeCN2yEJ5&amp;controls=0"
+          <iframe
+            src="https://www.youtube.com/embed/1rd5Q6uCHDo?si=uDJTmA3_6GtFTl0L"
             title="Leader Message"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
             className="w-full h-full"
-          /> */}
+          />
         </motion.div>
 
         {/* CTA below video */}
-        <a
+        {/* <a
           href="https://www.youtube.com/watch?v=d-VKYF4Zow0"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 text-emerald-400 hover:text-emerald-300 text-sm font-medium transition-colors"
         >
           → Watch directly on YouTube
-        </a>
+        </a> */}
       </motion.div>
     </section>
   );

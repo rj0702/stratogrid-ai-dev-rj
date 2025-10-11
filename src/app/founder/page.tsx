@@ -180,6 +180,7 @@ function FounderPage() {
   return (
     <section className='overflow-hidden bg-black'>
         <Founder2/>
+        {/* <Founder/> */}
     </section>
   )
 }

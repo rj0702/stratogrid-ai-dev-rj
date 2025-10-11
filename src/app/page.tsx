@@ -3,7 +3,7 @@ import CTA from "@/components/CTA"
 import FAQ from "@/components/FAQ"
 import About from "@/components/AboutUs"
 // import Bento from "@/components/Bento"
-// import LeaderVideoSection from "@/components/AboutYou"
+import LeaderVideoSection from "@/components/AboutYou"
 import HowItWorks from "@/components/HowItWorks";
 import TrustBuilder from "@/components/TrustBuilder";
 import Compliance from "@/components/Compliance";
@@ -27,7 +27,7 @@ export default function Home() {
       <Compliance/>
       <About/>
       {/* <ScrollIcons/> */}
-      {/* <LeaderVideoSection/> */}
+      <LeaderVideoSection/>
       <TrustBuilder/>
       {/* <IntegrationsSection/> */}
       <HowItWorks/>
