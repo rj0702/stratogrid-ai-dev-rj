@@ -11,17 +11,19 @@ import Compliance from "@/components/Compliance";
 // import IntegrationsSection from "@/components/Integrations"
 // import Hero2 from "@/components/Hero2"
 import Features2 from "@/components/Features2"
+import MainHero from "@/components/MainHero";
 // import Hero3 from "@/components/Hero3";
 // import Hero4 from "@/components/Hero4";
 // import Hero5 from "@/components/Hero5";
-import HeroGrid from "@/components/HeroGrid";
+// import HeroGrid from "@/components/HeroGrid";
 // import { ScrollIcons } from "@/components/scroll-icons";
 
 export default function Home() {
   return (
     <div className="flex flex-col justify-items-center min-h-screen bg-black">
+      <MainHero/>
       {/* <Hero5/> */}
-      <HeroGrid/>
+      {/* <HeroGrid/> */}
       {/* <Hero3/> */}
       {/* <Hero4/> */}
       <Compliance/>
