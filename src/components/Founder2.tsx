@@ -45,10 +45,10 @@
 //   );
 // }
 'use client';
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState, useRef  } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { X, ArrowLeft, ArrowDown } from "lucide-react";
+import { X, ArrowLeft, ArrowDown, ArrowUpRight, MousePointerClick } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 
@@ -139,6 +139,10 @@ export default function Founder2() {
     }),
     [dims, isPortrait]
   );
+
+
+
+  
     return (
         <section className="font-sans relative text-white max-w-7xl mx-auto ">
            <div className="absolute z-0 w-full md:w-[710px] lg:w-[950px]">
@@ -154,8 +158,15 @@ export default function Founder2() {
            </div>
 
 
-<Link href="/" className="absolute flex flex-row gap-1 mt-12 text-neutral-500 hover:text-neutral-200 z-20 px-4 cursor-pointer"><ArrowLeft size={22} />Back</Link>
-            <div className="flex flex-col-reverse sm:flex-col justify-center items-center z-10 relative">
+<Link href="/" className="absolute flex flex-row gap-1 mt-16 text-neutral-500 hover:text-neutral-200 z-20 px-4 cursor-pointer"><ArrowLeft size={22} />Back</Link>
+
+            <div className="flex flex-col sm:flex-col justify-center items-center z-10 relative">
+{/* Scroll Down Indicator - Sticks to top until next section */}
+  <div className="absolute sticky top-0 md:top-4 flex justify-center items-center py-4 bg-gradient-to-b from-black/80 to-transparent">
+    <p className="select-none animate-bounce flex flex-row font-semibold gap-1 text-white bg-neutral-200/30 rounded-full z-20 px-8 py-2 backdrop-blur-sm">
+      <ArrowDown size={22} /> Scroll down to read the article
+    </p>
+  </div>                        
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 z-10 mx-4">
          {/* Left: full div image */}
           <div className="relative w-full h-[200px] sm:h-[500px]">
@@ -179,9 +190,7 @@ export default function Founder2() {
           />
         </div>
             </div>
-            <div className="flex justify-center items-center z-30">
-              <p className="animate-bounce flex flex-row font-semibold gap-1 mt-6 text-white bg-neutral-200/30 rounded-full z-20 px-8 py-2"><ArrowDown size={22} />Scroll down to read the article</p>
-            </div>
+
             </div>
 
                     
@@ -208,7 +217,25 @@ export default function Founder2() {
             unoptimized
           />
         </button>
-        <p className="text-sm text-neutral-400">
+
+    <div className="absolute left-50 inset-0 flex items-center justify-center pointer-events-none">
+  <motion.div
+    animate={{ scale: [1, 1.25, 1] }}
+    transition={{
+      duration: 1,
+      ease: "easeInOut",
+      repeat: Infinity,
+    }}
+  >
+    <MousePointerClick
+      size={64}
+      className="text-white drop-shadow-lg"
+    />
+  </motion.div>
+</div>
+
+
+        <p className="text-sm text-emerald-400">
           Click the magazine to read it
         </p>
       </div>
@@ -227,6 +254,16 @@ export default function Founder2() {
         <p className="text-justify text-neutral-500 text-sm leading-relaxed max-w-md mx-auto md:mx-0">
           Stratogrid.ai is built like a neural map for the enterprise—an algorithmic fight plan against chaos. We fuse UMAP, SOM, and generative AI to expose blind spots, decode risks, and surface clarity in real time. Think of it as Jiu Jitsu for strategy: disciplined, adaptive, relentless. From compliance to execution, Stratogrid submits uncertainty and empowers leaders to act with precision, speed, and confidence.
         </p>
+        
+        <a
+          href="https://tradeflock.com/most-visionary-tech-leaders-2025/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex items-center gap-2 w-fit text-md font-semibold hover:text-emerald-400 hover:underline underline-offset-2 transition-all duration-300"
+        >
+          View on TradeFlock
+          <ArrowUpRight size={16} />
+        </a>
       </div>
 
       {/* Overlay Flipbook */}
